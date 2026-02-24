@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    body
+    {
+        overflow-x: hidden;
+    }
+    #outer
+    {
+        min-height: 2000px;
+        width: 1200px;
+        margin: 20px auto;
+        border: 1px solid transparent;
+       /* background: #f8f8f8;*/
+
+    }
+    /*follow*/
+    .follow 
+    {
+        height: 30px;
+        width: 1200px;
+        background: #f8f8f8;
+        padding: 0px 20px;
+        box-sizing: border-box;
+    }
+    .f1 
+    {
+        height: 30px;
+        width: 550px;
+        float: left;
+        color: gray;
+        padding-left: 20px;
+        box-sizing: border-box;
+        padding-top: 5px;
+
+    }
+    .f2
+    {
+        height: 30px;
+        width: 550px;
+        float: right;
+        text-align: right;
+        padding-right: 30px;
+        box-sizing: border-box;
+    }
+    .fbt 
+    {
+        height: 25px;
+        width: 100px;
+        background: #009cff;
+        border: none;
+        border-radius: 10px;
+        font-weight: bold;
+        color: white;
+        margin-top: 2px;
+        cursor: pointer;
+    }
+     /*Logo*/
+    .logo 
+    {
+        height:80px;
+        width: 1200px;
+        padding: 0px 20px;
+    }
+    .ll1 
+    {
+        height: 80px;
+        width: 500px;
+        float: left;
+        font-size: 70px;
+        font-weight: bold;
+        color: #009cff;
+        text-align: left;
+        box-sizing: border-box;
+        line-height: 80px;
+        background: white;
+    }
+    .ll2 
+    {
+        height: 80px;
+        width: 210px;
+        float: left;
+        text-align: center;
+        font-size: 15px;
+        font-weight: bold;
+        text-align: center;
+        background: white
+    }
+    .ll3
+    {
+        height: 80px;
+        width: 200px;
+        float: left;
+        font-size: 15px;
+        font-weight: bold;
+        text-align: center;
+        background: white;
+    }
+    .ll4
+    {
+        height: 80px;
+        width: 220px;
+        float: left;
+        font-size: 15px;
+        font-weight: bold;
+        text-align: center;
+        background: white;
+    }
+    .ll5 
+    {
+        color: gray;
+        text-align: center;
+    }
+    /*Menu*/
+    .menu 
+    {
+        height: 60px;
+        width: 1200px;
+        background: #009cff;
+        float: left;
+    }
+    ul
+    {
+        list-style: none;
+    }
+    a
+    {
+        text-decoration: none;
+    }
+    li
+    {
+        height: 40px;
+        width: 120px;
+        text-align: center;
+        color: white;
+        float: left;
+        font-size: 20px ;
+        line-height: 40px;
+        transform: translateY(-6px);
+    }
+    .mbt 
+    {
+        height: 40px;
+        width: 150px;
+        background: #f8f8f8;
+        border: none;
+        margin-left: 230px;
+        transform: translateY(-7px);
+        font-size: 16px;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+    li:hover 
+    {
+        background: white;
+        color: black;
+        border-radius: 20px;
+    }
+
+     /*slide*/
+    .slide 
+    {
+        height: 500px;
+        width: 1200px;
+        background: linear-gradient(rgba(0,0,0,.5)), url(image/meetingss.jpg);
+        background-size: cover;
+        background-attachment: fixed;
+    }
+    .s1 
+    {
+        text-align: center;
+        color: white;
+        font-size: 20px;
+        padding-top: 180px;
+        box-sizing: border-box;
+        font-weight: bold;
+    }
+    .s2 
+    {
+        padding: 0px 200px;
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 80px;
+        color: white;
+        margin: 0px;
+    }
+
+    /*Member*/
+    .member 
+    {
+        height: 330px;
+        width: 1200px;
+        padding: 20px 100px;
+        box-sizing: border-box;
+        background: #f8f8f8;
+
+    }
+    .m1 
+    {
+        height: 280px;
+        width: 230px;
+        background: #f8f8f8;
+        float: left;
+        margin-left: 10px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px 2px gray;
+    }
+    .mt1 
+    {
+        height: 100px;
+        width: 230px;
+    }
+    .mt2 
+    {
+        height: 100px;
+        width: 230px;
+        text-align: center;
+        font-size: 25px;
+        line-height: 100px;
+        padding-top: 10px;
+        box-sizing: border-box;
+    }
+    .mt3 
+    {
+        height: 80px;
+        width: 230px;
+        text-align: center;
+        font-weight: bold;
+        line-height: 80px;
+        font-weight: bold;
+        font-size: 50px;
+    }
+
+    /*About Us*/
+    .about 
+    {
+        height: 500px;
+        width: 1200px;
+        padding: 0px 20px ;
+        box-sizing: border-box;
+        background: #f8f8f8;
+
+    }
+
+    .d1 
+    {
+        height: 460px;
+        width:460px;
+        padding: 20px 20px;
+        border: 5px solid #009cff;
+        box-sizing: border-box;
+        border-radius: 5px;
+        float: left;
+
+    }
+    .ab1 
+    {
+        height: 460px;
+        width: 460px;
+        border-radius: 5px;
+    }
+    .d2 
+    {
+        height: 480px;
+        width: 650px;
+        float: left;
+        margin-left: 25px;
+        padding: 10px 0px;
+        padding-left: 30px;
+        box-sizing: border-box;
+    }
+    .abt1 
+    {
+        color: #009cff;
+        font-weight: bold;
+
+    }
+    .abt2 
+    {
+        font-size: 40px;
+
+    }
+    .abt3 
+    {
+        height: 70px;
+        width: 70px;
+        border-radius: 50%;
+    }
+    .abt4 
+    {
+        height: 50px;
+        width: 150px;
+        background: #009cff;
+        color: white;
+        border: none;
+        border-radius: 30px;
+    }
+
+    /*Services*/
+    .service 
+    {
+        min-height: 600px;
+        width: 1200px;
+        background: #f8f8f8;
+
+    }
+    .sr1
+    {
+        height: 200px;
+        width: 1200px;
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+        padding: 30px 100px;
+        box-sizing: border-box;
+        color: #009cff;
+    }
+    .sr3 
+    {
+        color: black;
+        font-size: 35px;
+        padding: 0px 250px;
+    }
+
+    .sr2 
+    {
+        height: 800px;
+        width: 1200px;
+        padding: 20px 20px;
+        box-sizing: border-box;
+        padding-left: 55px;
+    }
+    
+    .srbox 
+    {
+        height: 350px;
+        width: 350px;
+        background: white;
+        float: left;
+        margin-left: 10px;
+        border-radius: 5px;
+        box-shadow: 0px 0px 10px 2px gray;
+    }
+    .srbox1 
+    {
+        height: 350px;
+        width: 350px;
+        background: white;
+        float: left;
+        margin-left: 10px;
+        margin-top: 20px;
+        border-radius: 5px;
+        box-shadow: 0px 0px 10px 2px gray;
+    }
+    .sri 
+    {
+        height: 300px;
+        width: 320px;
+        box-sizing: border-box;
+        padding: 10px 14px;
+        border-radius: 10px;
+    }
+    .srtxt 
+    {
+        height: 50px;
+        width: 350px;
+        text-align: center;
+        line-height: 50px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    /*Choose*/
+    .choose 
+    {
+        min-height:500px ;
+        width: 1200px;
+        background:#f8f8f8;
+    }
+    .ch1
+    {
+        height: 500px;
+        width: 600px;
+        float: left;
+        padding: 30px 30px;
+        box-sizing: border-box;
+    }
+    .ch2 
+    {
+        height: 500px;
+        width: 600px;
+        float: left;
+    }
+    .c1 
+    {
+        font-size: 50px;
+        font-weight: bold;
+    }
+    .c2 
+    {
+        padding-top: 20px;
+        color: gray;
+    }
+    .ch11 
+    {
+        height: 400px;
+        width: 400px;
+        border: 5px solid #009cff;
+        border-radius: 5px;
+    }
+    .chim 
+    {
+        height: 450px;
+        width: 400px;
+        margin-top: 30px;
+        margin-left: 30px;
+        border-radius: 10px;
+    }
+    /*Projects*/
+    .project
+    {
+        min-height: 600px;
+        width: 1200px;
+        background: #f8f8f8;
+
+    }
+    .pr 
+    {
+        height: 350px;
+        width: 1100px;
+        margin-left: 50px;
+    }
+    .pr1 
+    {
+        height: 310px;
+        width: 310px;
+        float: left;
+        margin-left: 40px;
+        background: #f8f8f8;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px 2px gray;
+    }
+    .pr2 
+    {
+        height: 240px;
+        width: 310px;
+    }
+    .pr3 
+    {
+        height: 70px;
+        width: 310px;
+        font-weight: bold;
+        font-size: 20px;
+        padding-left: 10px;
+        box-sizing: border-box;
+    }
+    .prim 
+    {
+        height: 240px;
+        width: 310px;
+        padding: 10px 10px;
+        box-sizing: border-box;
+    }
+    .pr5 
+    {
+        font-size: 14px;
+        color: gray;
+        padding: 0px;
+        margin: 0px;
+        font-weight: normal;
+    }
+
+     /*OUR TEAM*/
+    .team 
+    {
+        min-height: 500px;
+        width: 1200px;
+        background: #f8f8f8;
+        text-align: center;
+        font-size: 20px;
+    }
+    .t1 
+    {
+        font-weight: bold;
+    }
+    .teami 
+    {
+        padding: 30px 30px;
+        box-sizing: border-box;
+        height: 180px;
+        width: 180px;
+        border-radius: 50%;
+    }
+
+    /*Testimonial*/
+
+    .testimonial
+    {
+        min-height: 500px;
+        width: 1200px;
+        background: #f8f8f8;
+        
+    }
+    .tes1 
+    {
+        height: 250px;
+        width: 330px;
+        float: left;
+        background:#f8f8f8;
+        margin: 10px;
+        border-radius: 5px;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        margin-left: 50px;
+        box-shadow: 0px 0px 10px 2px gray;
+    }
+    .tes1:hover 
+    {
+        background: #009cff;
+        color: white;
+    }
+    /*Footer*/
+    .footer 
+    {
+        min-height: 400px;
+        width: 1200px;
+        background: black;
+        padding: 50px 20px;
+        box-sizing: border-box;
+    }
+    .fbox 
+    {
+        height: 350px;
+        width: 260px;
+        float: left;
+        margin-left: 10px;
+        transform: translateX(+28px);
+       /* padding-left: 17px;*/
+    }
+    .ft 
+    {
+        height: 50px;
+        width: 260px;
+        font-size: 25px;
+        color: white;
+        font-weight: bold;
+        line-height: 50px;
+
+    }
+    .fb 
+    {
+        height: 300px;
+        width: 260px;
+        padding-top: 15px;
+        box-sizing: border-box;
+        color: gray;
+        padding-left: 15px ;
+    }
+    .fbig 
+    {
+        height: 70px;
+        width: 70px;
+        margin-left: 5px;
+        margin-bottom: 5px;
+        border-radius: 2px;
+        float: left;
+    }
+    .femail 
+    {
+        height: 20px;
+        width: 150px;
+        border: none;
+        padding: 10px;
+        border-radius: 5px;
+        background: none;
+        border: 1px solid gray;
+        
+    }
+    .fbtn
+    {
+        height: 40px;
+        width: 65px;
+        border: none;
+        border-radius: 5px;
+        background: #009cff;
+        color: white;
+    }
+    
+
+    
+    
+    
+</style>
+</head>
+<body>
+    <div id="outer">
+
+        <div class="follow">
+            <div class="f1"> Home / Career / Terms / Privacy </div>
+            <div class="f2">
+                <button class="fbt">Follow Us</button>
+            </div>
+        </div>
+
+        <div class="logo">
+            <div class="ll1">DGcom</div>
+            <div class="ll2">
+                <p class="ll5">Opening Hour</p>
+                Mon-Fri, 8:00-9:00
+            </div>
+            <div class="ll3">
+                <p class="ll5">Call Us</p>
+                +012 345 6789
+            </div>
+            <div class="ll4">
+                <p class="ll5">Email Us</p>
+                info@example.com
+            </div>
+        </div>
+
+        <div class="menu">
+            <ul>
+               <a href="#"><li>Home</li></a> 
+               <a href="#"><li>About</li></a> 
+               <a href="#"><li>Services</li></a> 
+               <a href="#"><li>Project</li></a> 
+               <a href="#"><li>Pages</li></a> 
+               <a href="#"><li>Contact Us</li></a> 
+            </ul>
+
+            <button class="mbt">Get Started</button>
+        </div>
+
+        <div class="slide">
+            <p class="s1">WE  ARE  LEADER  IN</p>
+            <h1 class="s2">Creative & Innovative Digital Solution</h1>
+        </div>
+
+        <div class="member">
+            <div class="m1">
+                <div class="mt1"></div>
+                <div class="mt2">Years Experience</div>
+                <div class="mt3">1234</div>
+            </div>
+            <div class="m1">
+                <div class="mt1"></div>
+                <div class="mt2">Team Members</div>
+                <div class="mt3">1234</div>
+            </div>
+            <div class="m1">
+                <div class="mt1"></div>
+                <div class="mt2">Satisfied Clients</div>
+                <div class="mt3">1234</div>
+            </div>
+            <div class="m1">
+                <div class="mt1"></div>
+                <div class="mt2">Projects Done</div>
+                <div class="mt3">1234</div>
+            </div>
+        </div>
+
+        <div class="about">
+            <div class="d1">
+                <img class="ab1" src="image/about.jpg" alt="error">
+            </div>
+            <div class="d2">
+                <p class="abt1">ABOUT US</p>
+                <h2 class="abt2">#1 Digital Solution With <b style="color: #009cff;">10 Years</b> Of Experience </h2>
+                <p style="color: gray;"> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veniam doloribus pariatur adipisci obcaecati voluptates voluptatum illum est odit vitae, ipsam repudiandae architecto voluptatem iusto saepe eos accusamus! A, impedit mollitia?</p>
+                <p style="color: gray;"> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veniam doloribus pariatur adipisci obcaecati voluptates voluptatum illum est odit vitae, ipsam repudiandae architecto voluptatem iusto saepe eos accusamus! A, impedit mollitia?</p>
+                <br>
+                <div style=" height:50px; width: 1200px;">
+                    <div style="float: left;">
+                        <img class="abt3" src="image/test1.jpg" alt="">
+                    </div>
+                    <div style="float: left; margin-left: 10px; ">
+                        <h4 style="margin:0px; padding-top:10px;" >Jhon Doe</h4>
+                    <p style="margin:0px; padding:0px; color:gray;" >SEO & Founder</p>
+                    </div>
+                </div>
+                <br>
+                
+                <button class="abt4">Read More</button>
+            </div>
+        </div>
+
+        <div class="service">
+            <div class="sr1">
+                <p>SERVICES</p>
+                <div class="sr3">We Focuse On Making The Best In All Sectors</div>
+            </div>
+
+            <div class="sr2">
+                <div class="srbox">
+                    <div class="sri">
+                        <img class="sri" src="image/ser5.jpg" alt="">  </div>
+                    <div class="srtxt">Web Design</div>
+                </div>
+                <div class="srbox">
+                    <div class="sri">
+                        <img class="sri" src="image/ser3.jpg" alt="">  </div>
+                    <div class="srtxt">App Development</div>
+                </div>
+                <div class="srbox">
+                    <div class="sri">
+                        <img class="sri" src="image/ser2.jpg" alt="">  </div>
+                    <div class="srtxt">Artificial Intelligence</div>
+                </div>
+                <div class="srbox1">
+                    <div class="sri">
+                        <img class="sri" src="image/ser1.jpg" alt="">  </div>
+                    <div class="srtxt">Social Marketing</div>
+                </div>
+                <div class="srbox1">
+                    <div class="sri">
+                        <img class="sri" src="image/ser6.jpg" alt="">  </div>
+                    <div class="srtxt">Data Analysis</div>
+                </div>
+                <div class="srbox1">
+                    <div class="sri">
+                        <img class="sri" src="image/ser4.jpg" alt="">  </div>
+                    <div class="srtxt">Cyber Security</div>
+                </div>
+            </div>
+            <div class="sr4"></div>
+        </div>
+
+        <div class="choose">
+            <div class="ch1">
+                <div style="color: #009cff; font-size:20px;">WHY CHOOSE US</div>
+                <div class="c1">Why People Trust Us? Learn About Us!</div>
+                <div class="c2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corrupti voluptatibus voluptate vero provident, consequuntur iste nulla ad, magni repudiandae placeat harum ipsum impedit eveniet iusto.</div>
+                <br>
+                <br>
+                <br>
+                <div style="color: gray;">Digital Marketing</div>
+                <input style="width: 100%;" type="range" >
+                <br>
+                <br>
+                <br>
+                <div style="color: gray;">SEO & Backlinks</div>
+                <input style="width: 100%;" type="range" >
+                <br>
+                <br>
+                <br>
+                <div style="color: gray;">Design & Development</div>
+                <input style="width: 100%;" type="range" >
+            </div>
+
+
+            <div class="ch2">
+                <div class="ch11">
+                    <img class="chim" src="image/man3.jpg" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="sr1">
+                <p>OUR PROJECTS</p>
+                <div class="sr3">Learn More About Our Complete Projects</div>
+            </div>
+            <div class="pr">
+                <div class="pr1">
+                    <div class="pr2">
+                        <img class="prim" src="image/image (3).jpg" alt="">
+                    </div>
+                    <div class="pr3">
+                        UI/UX Design
+                        <p class="pr5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, amet.</p>
+                    </div>
+                </div>
+                <div class="pr1">
+                    <div class="pr2">
+                        <img class="prim" src="image/image (17).jpg" alt="">
+                    </div>
+                    <div class="pr3">
+                        UI/UX Design
+                        <p class="pr5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, amet.</p>
+                    </div>
+                </div>
+                <div class="pr1">
+                    <div class="pr2">
+                        <img class="prim" src="image/image (11).jpg" alt="">
+                    </div>
+                    <div class="pr3">
+                        UI/UX Design
+                        <p class="pr5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, amet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="team">
+            <div class="sr1">
+                <p>OUR TEAM</p>
+                <div class="sr3">We Are A Creative Team For Your Dream Project </div>
+            </div>
+            <div class="pr">
+                <div class="pr1">
+                    <div class="pr2">
+                        <img class="teami" src="image/man1.jpg" alt="">
+                    </div>
+                    <div class="t1">
+                        Umakant Yadav
+                        <p class="pr5">Designation</p>
+                    </div>
+                </div>
+                <div class="pr1">
+                    <div class="pr2">
+                        <img class="teami" src="image/man2.jpg" alt="">
+                    </div>
+                    <div class="t1">
+                        Harsh Rai
+                        <p class="pr5">Designation</p>
+                    </div>
+                </div>
+                <div class="pr1">
+                    <div class="pr2">
+                        <img class="teami" src="image/man3.jpg" alt="">
+                    </div>
+                    <div class="t1">
+                        Utkarsh Lala
+                        <p class="pr5">Designation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial">
+            <div class="sr1">
+                <p>TESTIMONIAL</p>
+                <div class="sr3">What Our Clients Say!   </div>
+            </div>
+            <div class="tes1">
+                <div style=" height:50px; width: 1200px;">
+                    <div style="float: left;">
+                        <img class="abt3" src="image/man3.jpg" alt="">
+                    </div>
+                    <div style="float: left; margin-left: 10px; ">
+                        <h4 style="margin:0px; padding-top:10px;" >Harsh</h4>
+                    <p style="margin:0px; padding:0px; color:gray;" >Profession</p>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <div style="color: gray;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam molestias hic eveniet minus dolores voluptatum accusamus eius saepe rerum. Quos possimus sapiente est error, optio consectetur nam voluptas debitis laboriosam!</div>
+            </div>
+            <div class="tes1">
+                <div style=" height:50px; width: 1200px;">
+                    <div style="float: left;">
+                        <img class="abt3" src="image/man1.jpg" alt="">
+                    </div>
+                    <div style="float: left; margin-left: 10px; ">
+                        <h4 style="margin:0px; padding-top:10px;" >Saurabh</h4>
+                    <p style="margin:0px; padding:0px; color:gray;" >Profession</p>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <div style="color: gray;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam molestias hic eveniet minus dolores voluptatum accusamus eius saepe rerum. Quos possimus sapiente est error, optio consectetur nam voluptas debitis laboriosam!</div>
+            </div>
+            <div class="tes1">
+                <div style=" height:50px; width: 1200px;">
+                    <div style="float: left;">
+                        <img class="abt3" src="image/man2.jpg" alt="">
+                    </div>
+                    <div style="float: left; margin-left: 10px; ">
+                        <h4 style="margin:0px; padding-top:10px;" >Jhon Doe</h4>
+                    <p style="margin:0px; padding:0px; color:gray;" >Profession</p>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <div style="color: gray;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam molestias hic eveniet minus dolores voluptatum accusamus eius saepe rerum. Quos possimus sapiente est error, optio consectetur nam voluptas debitis laboriosam!</div>
+            </div>
+        </div>
+
+        <div class="footer">
+           <div class="fbox">
+            <div class="ft">Address</div>
+            <div class="fb">
+                123 Street, New York, USA <br>
+                <br>
+                +012 345 67890 <br>
+                <br>
+                info@example.com 
+                <br>
+                <br> 
+            </div>
+           </div>
+           <div class="fbox">
+            <div class="ft">Quick Links</div>
+            <div class="fb">
+                # About Us <br>
+                <br>
+                # Contact Us <br>
+                <br>
+                # Our Services <br>
+                <br>
+                # Terms & Condition<br>
+                <br>
+                # Support<br>
+                <br>
+            </div>
+           </div>
+           <div class="fbox">
+            <div class="ft">Gallery</div>
+            <div class="fb">
+            <img class="fbig" src="image/ser1.jpg" alt="">
+            <img class="fbig" src="image/ser2.jpg" alt="">
+            <img class="fbig" src="image/ser3.jpg" alt="">
+            <img class="fbig" src="image/ser4.jpg" alt="">
+            <img class="fbig" src="image/ser5.jpg" alt="">
+            <img class="fbig" src="image/ser6.jpg" alt="">
+            </div>
+           </div>
+           <div class="fbox">
+            <div class="ft">NewsLetter</div>
+            <div class="fb">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita, porro.
+                <br>
+                <br>
+                <input class="femail" type="email" placeholder="Your Email"> <button class="fbtn">SignUp</button></div>
+           </div>
+           
+        </div>
+        
+
+
+
+    </div>
+</body>
+</html>
